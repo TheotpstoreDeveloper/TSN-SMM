@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#6d45ff">
+<title>TSN MARKET — Reseller Portal</title>
+<link rel="icon" id="favicon" href="">
+<style>
+:root{--p:#6d45ff;--p2:#8c63ff;--bg:#f6f7fb;--card:#fff;--text:#151629;--muted:#6d7085;--line:#e8e9f1;--good:#0c9b61;--bad:#d83a55;--shadow:0 14px 40px rgba(31,25,72,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;border:0}.wrap{max-width:1180px;margin:auto;padding:0 18px}.header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;color:var(--text);text-decoration:none}.brand img{height:42px;max-width:190px;object-fit:contain}.brandText{font-size:19px}.navlinks{display:flex;gap:8px;align-items:center}.navlinks button{background:transparent;color:#46495d;padding:10px 12px;border-radius:10px}.navlinks button:hover{background:#f0effb}.menu{display:none;background:#f0effb;padding:10px 12px;border-radius:12px}.hero{padding:78px 0 48px;background:radial-gradient(circle at 85% 10%,#e9e1ff 0,transparent 35%),radial-gradient(circle at 5% 25%,#e8f1ff 0,transparent 32%)}.heroGrid{display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:center}.eyebrow{display:inline-flex;padding:7px 11px;border-radius:999px;background:#eee9ff;color:var(--p);font-size:12px;font-weight:800;letter-spacing:.04em}.hero h1{font-size:clamp(38px,6vw,66px);line-height:1.02;margin:17px 0}.hero p{font-size:18px;line-height:1.7;color:var(--muted);max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.primary,.secondary{padding:13px 18px;border-radius:13px;font-weight:800}.primary{background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;box-shadow:0 12px 24px rgba(109,69,255,.22)}.secondary{background:#fff;color:var(--text);border:1px solid var(--line)}.heroCard{background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:26px;padding:25px}.heroCard .mini{padding:15px;border-radius:17px;background:#f7f6ff;margin-top:12px}.section{padding:62px 0}.sectionHead{display:flex;justify-content:space-between;gap:15px;align-items:end;margin-bottom:25px}.section h2{font-size:30px;margin:0 0 7px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow)}.plan{position:relative;overflow:hidden}.badge{display:inline-block;background:#eee9ff;color:var(--p);padding:6px 9px;border-radius:999px;font-size:11px;font-weight:900}.price{font-size:35px;font-weight:900;margin:12px 0}.price small{font-size:13px;color:var(--muted);font-weight:600}.list{padding:0;margin:17px 0;list-style:none}.list li{margin:10px 0;color:#45485d}.list li:before{content:"✓";color:var(--good);font-weight:900;margin-right:8px}.full{width:100%}.feature{display:flex;gap:14px;align-items:flex-start}.featureIcon{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:#eee9ff;color:var(--p);font-weight:900}.faq{border-bottom:1px solid var(--line);padding:17px 0}.faq summary{font-weight:800;cursor:pointer}.footer{background:#11121c;color:#fff;padding:45px 0}.footer .muted{color:#aeb1c2}.modalBack{display:none;position:fixed;inset:0;background:rgba(12,13,22,.62);z-index:50;align-items:center;justify-content:center;padding:16px}.modalBack.show{display:flex}.modal{background:#fff;width:min(620px,100%);max-height:92vh;overflow:auto;border-radius:24px;padding:24px;box-shadow:0 30px 90px rgba(0,0,0,.25)}.modal h3{margin-top:0}.close{float:right;background:#f1f2f6;border-radius:10px;width:34px;height:34px}.steps{display:flex;gap:8px;margin:18px 0}.step{flex:1;text-align:center;padding:8px;border-radius:10px;background:#f0f1f6;color:#777;font-size:12px;font-weight:800}.step.on{background:#eee9ff;color:var(--p)}.formrow{margin:13px 0}.formrow label{display:block;font-size:13px;font-weight:800;margin-bottom:7px}.input{width:100%;padding:13px 14px;border:1px solid #dfe1ea;border-radius:12px;outline:none;background:#fff}.input:focus{border-color:var(--p);box-shadow:0 0 0 3px rgba(109,69,255,.1)}textarea.input{min-height:120px;resize:vertical}.paymentBox{background:#f7f7fc;border:1px solid var(--line);border-radius:18px;padding:18px;text-align:center}.qr{display:block;width:240px;height:240px;max-width:100%;object-fit:contain;background:#fff;border:1px solid #e3e4ec;border-radius:18px;margin:14px auto;padding:10px;box-shadow:0 10px 28px rgba(30,32,50,.10)}.payActions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:8px 0 14px}.payAction{padding:10px 14px;border-radius:11px;background:#fff;border:1px solid #dddfea;color:#282a39;font-weight:800}.payAction:hover{border-color:var(--p);color:var(--p)}.upiRow{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}.upiText{font-size:18px;font-weight:900;word-break:break-all}.timer{font-size:22px;font-weight:900;color:var(--bad);margin:12px 0}.warning{background:#fff4e7;border:1px solid #ffd6a5;color:#8a5100;padding:12px;border-radius:12px;font-size:13px;line-height:1.55}.success{text-align:center;padding:18px}.successIcon{width:68px;height:68px;border-radius:50%;display:grid;place-items:center;background:#e8fbf2;color:var(--good);font-size:30px;margin:0 auto 15px}.statusActive{color:var(--good);font-weight:900}.statusExpired{color:var(--bad);font-weight:900}.notice{padding:13px 15px;border-radius:12px;background:#eef4ff;color:#35507b;margin-bottom:15px}.toast{position:fixed;right:18px;bottom:18px;z-index:100;background:#171822;color:#fff;padding:13px 16px;border-radius:13px;display:none;box-shadow:var(--shadow)}.toast.show{display:block}.hidden{display:none!important}.empty{padding:30px;text-align:center;color:var(--muted);border:1px dashed #d8dae4;border-radius:16px}.ann{padding:15px;border-left:4px solid var(--p);background:#fff;border-radius:12px;margin:10px 0;box-shadow:var(--shadow)}@media(max-width:850px){.heroGrid{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.navlinks{display:none}.menu{display:block}}@media(max-width:600px){.grid{grid-template-columns:1fr}.hero{padding-top:48px}.section{padding:45px 0}.nav{height:64px}.brand img{height:36px;max-width:160px}.modal{padding:18px}}
+
+.sideDrawer{position:fixed;top:0;right:-330px;width:min(330px,88vw);height:100vh;background:#fff;z-index:80;padding:18px;box-shadow:-18px 0 50px rgba(20,20,50,.18);transition:right .25s ease;display:flex;flex-direction:column;gap:8px}
+.sideDrawer.open{right:0}.drawerOverlay{position:fixed;inset:0;background:rgba(10,12,25,.45);z-index:70;display:none}.drawerOverlay.open{display:block}
+.drawerHead{display:flex;align-items:center;justify-content:space-between;padding:8px 4px 18px;font-size:18px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.drawerHead button{width:38px;height:38px;border-radius:12px;background:#f0f1f6;font-size:24px}
+.sideDrawer>button{padding:14px;text-align:left;border-radius:13px;background:#f7f7fb;color:var(--text);font-weight:800}
+.sideDrawer>button:hover{background:#eee9ff;color:var(--p)}
+.categoryWrap{margin-bottom:22px}.categoryCard{overflow:hidden;padding:0;cursor:pointer}.categoryCard img{width:100%;height:150px;object-fit:cover;display:block}.categoryBody{padding:17px}.categoryBody h3{margin:0 0 6px}.categoryBody p{margin:0}.categoryPlans{display:none;margin-top:18px}.categoryPlans.open{display:grid}
+.planImage{width:100%;height:150px;object-fit:cover;border-radius:15px;margin:-2px 0 14px}
+</style>
+</head>
+<body>
+<header class="header"><div class="wrap nav">
+<a class="brand" href="#"><img id="headerLogo" class="hidden"><span id="brandText" class="brandText">TSN MARKET</span></a>
+<nav class="navlinks">
+<button onclick="go('plans')">Plans</button><button onclick="go('how')">How It Works</button><button onclick="openSubscription()">My Subscription</button><button onclick="go('tasks')">Tasks & Rewards</button><button onclick="go('about')">About</button>
+</nav><button class="menu" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+</div></header>
+<div id="sideDrawer" class="sideDrawer">
+  <div class="drawerHead"><b>TSN MARKET</b><button onclick="toggleMenu()">×</button></div>
+  <button onclick="drawerGo('plans')">◆ Subscription Plans</button>
+  <button onclick="drawerGo('how')">✓ How It Works</button>
+  <button onclick="drawerSubscription()">◉ My Subscription</button>
+  <button onclick="drawerGo('tasks')">★ Tasks & Rewards</button>
+  <button onclick="drawerGo('about')">ⓘ About</button>
+  <button onclick="drawerGo('announcements')">⚑ Announcements</button>
+</div>
+<div id="drawerOverlay" class="drawerOverlay" onclick="toggleMenu()"></div>
+
+<main>
+<section class="hero"><div class="wrap heroGrid">
+<div><span class="eyebrow">SOCIAL MEDIA SERVICES • RESELLER PROGRAM</span><h1>Grow your business with the <span style="color:var(--p)">TSN MARKET</span> Reseller Program.</h1><p id="heroDesc">Professional tools, reseller pricing and structured rewards for partners who want to build and manage social media service businesses.</p><div class="actions"><button class="primary" onclick="go('plans')">Explore Reseller Plans</button><button class="secondary" onclick="openSubscription()">Check My Subscription</button></div></div>
+<div class="heroCard"><b>Why join?</b><div class="mini">💰 <b>Reseller pricing</b><br><span class="muted">Access plan-based reseller benefits.</span></div><div class="mini">🎯 <b>Monthly tasks & rewards</b><br><span class="muted">Complete eligible tasks and earn bonuses.</span></div><div class="mini">⚡ <b>Dedicated management</b><br><span class="muted">Applications are reviewed by the Reseller Management Team.</span></div></div>
+</div></section>
+
+<section class="section" id="subscriptionCategories"><div class="wrap"><div class="sectionHead"><div><h2>Subscription Plans</h2><div class="muted">Explore reseller categories and choose the plan that suits you.</div></div></div><div id="categoriesGrid" class="grid"></div></div></section>
+
+<section class="section" id="plans"><div class="wrap"><div class="sectionHead"><div><h2>Reseller Plans</h2><div class="muted">Choose the plan that fits your business.</div></div></div><div id="plansGrid" class="grid"></div></div></section>
+
+<section class="section" id="how"><div class="wrap"><div class="sectionHead"><div><h2>How It Works</h2><div class="muted">A simple application and verification process.</div></div></div><div class="grid">
+<div class="card feature"><div class="featureIcon">01</div><div><b>Select a plan</b><p class="muted">Review the available reseller plans, benefits and rewards, then choose your preferred plan.</p></div></div>
+<div class="card feature"><div class="featureIcon">02</div><div><b>Submit your details</b><p class="muted">Enter your full name and the Gmail address attached to your TSN MARKET account.</p></div></div>
+<div class="card feature"><div class="featureIcon">03</div><div><b>Make payment</b><p class="muted">Pay the exact plan amount using the payment method shown on the payment page.</p></div></div>
+<div class="card feature"><div class="featureIcon">04</div><div><b>Enter UTR</b><p class="muted">Enter the correct UTR or transaction ID and submit your application before the timer expires.</p></div></div>
+<div class="card feature"><div class="featureIcon">05</div><div><b>Verification</b><p class="muted">The Reseller Management Team reviews the application and payment.</p></div></div>
+<div class="card feature"><div class="featureIcon">06</div><div><b>Activation</b><p class="muted">After approval, your subscription validity is activated and the result is sent to your Gmail.</p></div></div>
+</div></div></section>
+
+<section class="section" id="tasks"><div class="wrap"><div class="sectionHead"><div><h2>Monthly Tasks & Rewards</h2><div class="muted">Complete eligible tasks and receive the reward specified by the management team.</div></div></div><div id="tasksGrid" class="grid"></div></div></section>
+
+<section class="section" id="about"><div class="wrap"><div class="card"><h2>About TSN MARKET</h2><p id="aboutText" class="muted">TSN MARKET provides social media services and tools for customers and resellers.</p></div></div></section>
+
+<section class="section"><div class="wrap"><h2>Announcements</h2><div id="announcements"></div></div></section>
+
+<section class="section"><div class="wrap"><div class="card"><h2>Frequently Asked Questions</h2>
+<details class="faq"><summary>Who can apply for the Reseller Program?</summary><p class="muted">Users with a valid TSN MARKET account can apply for an available reseller plan, subject to verification and approval.</p></details>
+<details class="faq"><summary>When does my subscription start?</summary><p class="muted">The subscription becomes active only after your application is approved by the Reseller Management Team.</p></details>
+<details class="faq"><summary>What happens after expiry?</summary><p class="muted">Your status changes to Expired automatically. You can use the Join Again option to submit a new subscription request.</p></details>
+<details class="faq"><summary>Can I submit a fake payment?</summary><p class="muted">No. Only genuine payments should be submitted. Fraudulent or fake payment information may result in permanent account suspension.</p></details>
+</div></div></section>
+</main>
+
+<footer class="footer"><div class="wrap"><h3>TSN MARKET</h3><p class="muted">Social Media Services Center / Provider for Resellers.</p><div class="actions"><button class="secondary" onclick="openPage('terms')">Terms of Service</button><button class="secondary" onclick="openPage('privacy')">Privacy Policy</button><button class="secondary" onclick="openPage('disclaimer')">Disclaimer</button><button class="secondary" onclick="openPage('instructions')">How to Fill the Form</button></div></div></footer>
+
+
+<style>
+.wa-support{position:fixed;right:18px;bottom:20px;width:62px;height:62px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;z-index:99998;text-decoration:none;box-shadow:0 12px 32px rgba(0,0,0,.22);transition:transform .2s ease,box-shadow .2s ease;isolation:isolate}.wa-support:hover{transform:scale(1.07);box-shadow:0 15px 38px rgba(0,0,0,.28)}.wa-support svg{width:34px;height:34px;fill:#fff;position:relative;z-index:2}.wa-pulse{position:absolute;inset:-7px;border:2px solid rgba(37,211,102,.48);border-radius:50%;animation:waPulse 1.8s ease-out infinite;pointer-events:none}@keyframes waPulse{0%{transform:scale(.82);opacity:.85}70%{transform:scale(1.18);opacity:0}100%{transform:scale(1.18);opacity:0}}.wa-label{position:fixed;right:90px;bottom:28px;background:#171822;color:#fff;padding:10px 14px;border-radius:12px;font-size:13px;font-weight:800;box-shadow:0 10px 25px rgba(0,0,0,.18);z-index:99997;white-space:nowrap}.wa-label:after{content:"";position:absolute;right:-6px;top:50%;margin-top:-6px;border-width:6px 0 6px 7px;border-style:solid;border-color:transparent transparent transparent #171822}@media(max-width:600px){.wa-support{width:58px;height:58px;right:15px;bottom:18px}.wa-support svg{width:31px;height:31px}.wa-label{display:none}}
+</style>
+<a id="waSupport" class="wa-support" href="#" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Support"><span class="wa-pulse"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.78 11.78 0 0 0 12.05 0C5.56 0 .28 5.28.28 11.77c0 2.08.54 4.11 1.56 5.9L.17 24l6.47-1.64a11.76 11.76 0 0 0 5.4 1.3h.01c6.49 0 11.77-5.28 11.77-11.77 0-3.15-1.23-6.11-3.3-8.41ZM12.05 21.7h-.01a9.92 9.92 0 0 1-5.05-1.38l-.36-.21-3.84.97 1.03-3.74-.23-.38a9.9 9.9 0 1 1 8.46 4.74Zm5.43-7.42c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.49-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.08 4.5.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg></a><div class="wa-label">Need help? Chat with us</div>
+
+<div id="modalBack" class="modalBack"><div class="modal" id="modal"></div></div>
+<div id="toast" class="toast"></div>
+
+<script>window.addEventListener("error",e=>{console.error(e.error||e.message);const t=document.getElementById("toast");if(t){t.textContent="A website script error occurred. Please refresh and try again.";t.classList.add("show")}});</script>
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+import {getFirestore,collection,addDoc,getDocs,query,where,doc,getDoc} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+const firebaseConfig={apiKey:"AIzaSyC7UdNo4IPxTvRlw3Sp4flO5e71eK4vEd8",authDomain:"tsn-reseller-portal.firebaseapp.com",projectId:"tsn-reseller-portal",storageBucket:"tsn-reseller-portal.firebasestorage.app",messagingSenderId:"644610659771",appId:"1:644610659771:web:19d3f509bd8ec2d2d4a09e",measurementId:"G-GKSCCR035N"};
+const app=initializeApp(firebaseConfig),db=getFirestore(app);
+function istDateTime(v){const d=v?.toDate?v.toDate():new Date(v);if(!d||isNaN(d))return "—";return new Intl.DateTimeFormat("en-IN",{timeZone:"Asia/Kolkata",day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit",hour12:true}).format(d)}
+let settings={},plans=[],methods=[],categories=[],selectedPlan=null,selectedMethod=null,timer=null,formState={};
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[m]));
+const money=n=>"₹"+Number(n||0).toLocaleString("en-IN");
+function toast(x){$("toast").textContent=x;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),3000)}
+function openModal(html){$("modal").innerHTML=html;$("modalBack").classList.add("show")}
+function closeModal(){$("modalBack").classList.remove("show");clearInterval(timer);timer=null}
+window.closeModal=closeModal;
+$("modalBack").addEventListener("click",e=>{if(e.target.id==="modalBack")closeModal()});
+window.go=id=>{const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:"smooth",block:"start"});closeDrawer()};
+window.toggleMenu=()=>{document.getElementById("sideDrawer").classList.toggle("open");document.getElementById("drawerOverlay").classList.toggle("open")};
+function closeDrawer(){document.getElementById("sideDrawer").classList.remove("open");document.getElementById("drawerOverlay").classList.remove("open")}
+window.drawerGo=id=>{closeDrawer();setTimeout(()=>go(id),80)};
+window.drawerSubscription=()=>{closeDrawer();setTimeout(()=>openSubscription(),80)};
+
+async function loadCollection(name){
+  try{const snap=await getDocs(collection(db,name));return snap.docs.map(d=>({id:d.id,...d.data()}));}
+  catch(e){console.error(name,e);return []}
+}
+async function init(){
+ settings=(await getDoc(doc(db,"settings","general"))).exists()?(await getDoc(doc(db,"settings","general"))).data():{};
+ categories=(await loadCollection("categories")).filter(x=>x.active!==false).sort((a,b)=>(a.order||0)-(b.order||0));
+ plans=(await loadCollection("plans")).filter(x=>x.active!==false && x.status!=="hidden").sort((a,b)=>(a.order||0)-(b.order||0));
+ const taskData=(await loadCollection("tasks")).filter(x=>x.active!==false);
+ renderTasks(taskData);
+ methods=(await loadCollection("paymentMethods")).filter(x=>x.active!==false);
+ renderBrand();renderCategories();renderPlans();renderAnnouncements();loadPolicies();
+}
+
+function setupWhatsApp(){
+ const a=document.getElementById("waSupport");
+ if(!a)return;
+ const raw=(settings.whatsappNumber||settings.supportWhatsapp||"41783180468").toString();
+ const number=raw.replace(/[^0-9]/g,"");
+ const message=settings.whatsappMessage||"Hello TSN Reseller Support, I need help regarding my reseller subscription.";
+ a.href="https://wa.me/"+number+"?text="+encodeURIComponent(message);
+}
+
+function renderBrand(){
+ setupWhatsApp();
+ const logo=settings.logoUrl||settings.headerLogoUrl;
+ if(logo){$("headerLogo").src=logo;$("headerLogo").classList.remove("hidden");$("brandText").classList.add("hidden");$("favicon").href=settings.faviconUrl||logo}
+ if(settings.siteName){$("brandText").textContent=settings.siteName}
+ if(settings.description)$("heroDesc").textContent=settings.description;
+ if(settings.about)$("aboutText").textContent=settings.about;
+ document.title=(settings.siteName||"TSN MARKET")+" — Reseller Portal";
+}
+function renderCategories(){
+ const g=$("categoriesGrid"); if(!g)return;
+ if(!categories.length){
+   g.innerHTML='<div class="empty" style="grid-column:1/-1">Subscription categories will appear here when published by the management team.</div>';
+   return;
+ }
+ g.innerHTML=categories.map(c=>{
+   const items=plans.filter(p=>p.categoryId===c.id || p.category===c.name);
+   const image=c.imageBase64||c.imageUrl||c.image||"";
+   return `<div class="categoryWrap"><div class="card categoryCard" onclick="toggleCategory('${c.id}')">${image?`<img src="${esc(image)}" alt="${esc(c.name)}">`:""}<div class="categoryBody"><h3>${esc(c.name||"Subscription Plans")}</h3><p class="muted">${esc(c.description||"Choose a reseller subscription plan.")}</p><div style="margin-top:10px;font-weight:800;color:var(--p)">${items.length} Plan${items.length===1?"":"s"} • Tap to view</div></div></div><div id="catPlans_${c.id}" class="categoryPlans grid">${items.length?items.map(p=>planCard(p)).join(""):'<div class="empty" style="grid-column:1/-1">No active plans in this category.</div>'}</div></div>`;
+ }).join("");
+}
+window.toggleCategory=id=>{const el=$("catPlans_"+id);if(el)el.classList.toggle("open")};
+function planCard(p){
+ const img=p.imageBase64||p.imageUrl||p.planImage||"";
+ return `<div class="card plan">${img?`<img class="planImage" src="${esc(img)}" alt="${esc(p.name)}">`:""}<span class="badge">${esc(p.badge||"RESELLER PLAN")}</span><h3>${esc(p.name)}</h3><div class="price">${money(p.price)} <small>/ ${esc(p.validityText||"month")}</small></div><p class="muted">${esc(p.description||"Professional reseller benefits.")}</p><ul class="list">${(p.benefits||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${p.task?`<div class="mini"><b>Monthly Task</b><br>${esc(p.task)}<br><b>Reward:</b> ${esc(p.reward||"As announced")}</div>`:""}<button class="primary full" onclick="event.stopPropagation();startApplication('${p.id}')">Select Plan</button></div>`;
+}
+function renderPlans(){
+ const g=$("plansGrid");if(!g)return;
+ if(!plans.length){g.innerHTML='<div class="empty" style="grid-column:1/-1">Reseller plans will appear here when published by the management team.</div>';return}
+ const uncategorized=plans.filter(p=>!p.categoryId && !p.category);
+ g.innerHTML=uncategorized.length?uncategorized.map(planCard).join(""):'<div class="empty" style="grid-column:1/-1">Plans are available above inside Subscription Plans categories.</div>';
+}
+function renderTasks(items){const g=$("tasksGrid");if(!g)return;g.innerHTML=items.length?items.map(t=>`<div class="card"><span class="badge">${esc(t.planName||"ALL PLANS")}</span><h3>${esc(t.title||"Monthly Task")}</h3><p class="muted">${esc(t.description||"")}</p><p><b>Target:</b> ${esc(t.target||"As announced")}</p><p><b>Reward:</b> ${esc(t.reward||"As announced")}</p></div>`).join(""):'<div class="empty" style="grid-column:1/-1">No monthly tasks are currently published.</div>'}
+function renderAnnouncements(){
+ loadCollection("announcements").then(a=>{$("announcements").innerHTML=a.filter(x=>x.active!==false).sort((a,b)=>(b.createdAt?.seconds||0)-(a.createdAt?.seconds||0)).slice(0,8).map(x=>`<div class="ann"><b>${esc(x.title)}</b><div class="muted">${esc(x.text)}</div></div>`).join("")||'<div class="empty">No current announcements.</div>'})
+}
+async function loadPolicies(){}
+window.startApplication=async id=>{
+ selectedPlan=plans.find(x=>x.id===id);if(!selectedPlan)return;
+ openModal(`<button class="close" onclick="closeModal()">×</button><h3>Apply for ${esc(selectedPlan.name)}</h3><div class="steps"><span class="step on">1. Plan</span><span class="step on">2. Details</span><span class="step">3. Payment</span></div><div class="notice"><b>${money(selectedPlan.price)}</b> — ${esc(selectedPlan.validityText||"subscription")}</div><div class="formrow"><label>Full Name</label><input id="fullName" class="input" placeholder="Enter your full name" maxlength="80"></div><div class="formrow"><label>TSN MARKET Attached Gmail</label><input id="gmail" type="email" class="input" placeholder="you@example.com" maxlength="120"></div><button class="primary full" onclick="toPayment()">Continue to Payment</button>`);
+};
+window.toPayment=async()=>{
+ const full=$("fullName").value.trim(),gmail=$("gmail").value.trim().toLowerCase();
+ if(!full||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(gmail)){toast("Please enter a valid name and Gmail address.");return}
+ formState={full,gmail};selectedMethod=methods[0];
+ if(!selectedMethod){toast("Payment is temporarily unavailable.");return}
+ openPayment();
+};
+function openPayment(){
+ const m=selectedMethod||methods[0];
+ const qr=m.qrBase64||m.qrUrl||m.qr||"";
+ const upi=String(m.upiId||"");
+ const qrMarkup=qr?`<img id="paymentQR" class="qr" src="${esc(qr)}" alt="Payment QR Code"><div class="payActions"><button type="button" class="payAction" onclick="downloadPaymentQR()">⇩ Download QR</button></div>`:`<div class="empty" style="margin:12px 0">Payment QR is not available. Please use the UPI ID below.</div>`;
+ const upiMarkup=upi?`<div class="upiRow"><span class="upiText" id="upiValue">${esc(upi)}</span><button type="button" class="payAction" onclick="copyPaymentUPI()">Copy UPI</button></div>`:`<div class="muted">UPI ID not available</div>`;
+ openModal(`<button class="close" onclick="closeModal()">×</button><h3>Complete Payment</h3><div class="steps"><span class="step on">1. Plan</span><span class="step on">2. Details</span><span class="step on">3. Payment</span></div><div class="paymentBox"><b>${esc(selectedPlan.name)}</b><div class="price">${money(selectedPlan.price)}</div>${qrMarkup}<div><b>${esc(m.name||"UPI Payment")}</b></div>${upiMarkup}${m.instructions?`<div class="muted" style="margin-top:10px">${esc(m.instructions)}</div>`:""}</div><div class="timer" id="timer">03:00</div><div class="warning"><b>Payment Safety Notice:</b> Submit only a genuine payment. Fake, edited, invalid or fraudulent payment details may result in permanent suspension of your TSN MARKET account.</div><div class="formrow"><label>UTR / Transaction ID</label><input id="utr" class="input" maxlength="100" placeholder="Enter the UTR or transaction ID"></div><button class="primary full" onclick="submitApplication()">Submit Reseller Request</button>`);
+ startTimer();
+}
+window.copyPaymentUPI=async()=>{
+ const el=$("upiValue");if(!el)return;
+ const value=el.textContent.trim();
+ try{await navigator.clipboard.writeText(value);toast("UPI ID copied successfully.");}
+ catch(e){const ta=document.createElement("textarea");ta.value=value;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove();toast("UPI ID copied successfully.");}
+};
+window.downloadPaymentQR=()=>{
+ const img=$("paymentQR");if(!img)return;
+ const a=document.createElement("a");a.href=img.src;a.download="TSN-MARKET-Payment-QR.png";a.target="_blank";document.body.appendChild(a);a.click();a.remove();toast("QR download started.");
+};
+function startTimer(){
+ let left=180;$("timer").textContent="03:00";clearInterval(timer);
+ timer=setInterval(()=>{left--;if(left<=0){clearInterval(timer);timer=null;openModal(`<div class="success"><div class="successIcon">!</div><h3>Payment Session Expired</h3><p class="muted">Your entered details and payment session have been cancelled because the 3-minute timer expired.</p><button class="primary" onclick="location.reload()">Refresh Website</button></div>`);return}const m=Math.floor(left/60),s=left%60;$("timer").textContent=`${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`},1000)
+}
+window.submitApplication=async()=>{
+ const utr=$("utr").value.trim();
+ if(utr.length<5){toast("Please enter a valid UTR / Transaction ID.");return}
+ const payload={fullName:formState.full,gmail:formState.gmail,planId:selectedPlan.id,planName:selectedPlan.name,amount:Number(selectedPlan.price||0),utr,paymentMethod:selectedMethod.name||"UPI",status:"pending",createdAt:new Date()};
+ try{
+  await addDoc(collection(db,"applications"),payload);clearInterval(timer);
+  openModal(`<div class="success"><div class="successIcon">✓</div><h3>Request Submitted Successfully</h3><p class="muted">Your Reseller request has been received. Our <b>Reseller Management Team</b> will verify your payment and application and notify you via your registered Gmail.</p><button class="primary" onclick="location.reload()">Done</button></div>`);
+ }catch(e){console.error(e);toast("Could not submit your request. Please try again.");}
+};
+window.openSubscription=()=>openModal(`<button class="close" onclick="closeModal()">×</button><h3>My Subscription</h3><p class="muted">Enter the Gmail attached to your TSN MARKET account to check your Reseller subscription.</p><div class="formrow"><label>Gmail</label><input id="subEmail" type="email" class="input" placeholder="you@example.com"></div><button class="primary full" onclick="checkSubscription()">Check Subscription</button><div id="subResult"></div>`);
+window.checkSubscription=async()=>{
+ const email=$("subEmail").value.trim().toLowerCase();if(!email){toast("Enter your Gmail.");return}
+ try{
+  const q=query(collection(db,"subscriptions"),where("gmail","==",email));const snap=await getDocs(q);
+  const rows=snap.docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>(b.expiryDate?.seconds||0)-(a.expiryDate?.seconds||0));
+  if(!rows.length){$("subResult").innerHTML='<div class="empty" style="margin-top:15px">No Reseller subscription was found for this Gmail.</div>';return}
+  const d=rows[0],start=d.startDate?.toDate?d.startDate.toDate():new Date(d.startDate),end=d.expiryDate?.toDate?d.expiryDate.toDate():new Date(d.expiryDate),active=end.getTime()>Date.now()&&d.status!=="expired";
+  $("subResult").innerHTML=`<div class="card" style="margin-top:15px"><div class="${active?"statusActive":"statusExpired"}">${active?"● ACTIVE":"● EXPIRED"}</div><h3>${esc(d.planName||"Reseller Plan")}</h3><p class="muted">Started: <b>${istDateTime(start)}</b><br>Expires: <b>${istDateTime(end)}</b><br><span class="muted">India Standard Time (IST)</span></p>${active?`<div class="notice">Your Reseller subscription is currently active.</div>`:`<div class="warning">Your Reseller subscription has expired.</div><button class="primary full" onclick="closeModal();startApplicationByPlan('${esc(d.planId||"")}')">Join Again</button>`}</div>`;
+ }catch(e){console.error(e);$("subResult").innerHTML='<div class="warning" style="margin-top:15px">Subscription lookup is temporarily unavailable. Please try again later.</div>'}
+};
+window.startApplicationByPlan=id=>{const p=plans.find(x=>x.id===id);if(p)startApplication(p.id);else{toast("This plan is no longer available.");go("plans")}};
+window.openPage=async type=>{
+ const defaults={terms:["Terms of Service","By using this portal, you agree to follow TSN MARKET rules and submit accurate information and genuine payment details."],privacy:["Privacy Policy","Information submitted through this portal may be used to process reseller applications, verify payments, manage subscriptions and communicate application results."],disclaimer:["Disclaimer","Reseller availability, pricing, rewards and benefits may change. Approval is subject to verification and management review."],instructions:["How to Fill the Form","1. Select a reseller plan. 2. Enter your full name and attached Gmail. 3. Pay the exact amount shown. 4. Enter the correct UTR/transaction ID. 5. Submit before the 3-minute payment timer expires."]};
+ const title=defaults[type]?.[0]||type,text=settings[type]||defaults[type]?.[1]||"";
+ openModal(`<button class="close" onclick="closeModal()">×</button><h3>${esc(title)}</h3><div class="muted" style="white-space:pre-line;line-height:1.8">${esc(text)}</div>`);
+};
+init();
+</script>
+</body>
+</html>
